@@ -1,4 +1,4 @@
-#### Run ```EnergyCharge_module.cc```
+#### Run EnergyCharge_module.cc
 Plots deposited charge vs deposited energy.
 
 Usually use a muon sample for the calibration.
