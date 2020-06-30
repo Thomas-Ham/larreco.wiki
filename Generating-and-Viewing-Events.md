@@ -45,3 +45,29 @@ lar -c eventdump.fcl outputfile_g4_detsim_reco.root -n 1
 https://cdcvs.fnal.gov/redmine/projects/sbn-analysis-group/wiki/How_to_access_the_SBND_samples
 
 https://cdcvs.fnal.gov/redmine/projects/sbn-analysis-group/wiki/How_to_access_SBND_sample
+
+#### SAM Files - List Samples
+```
+samweb list-definitions
+```
+ 
+#### List Files in Sample
+```
+samweb list-definition-files workshop_SBNWorkshop0319_prodcorsika_cosmics_cmc_reco
+``` 
+#### Get Info on File
+```
+samweb get-metadata reco-62d37c8a-f09e-40e2-a002-9d9ff0247cbd.root
+``` 
+
+#### Get Location of File
+```
+samweb locate-file reco-62d37c8a-f09e-40e2-a002-9d9ff0247cbd.root
+``` 
+
+#### Actually Get File (should (probably) do it on /pnfs and might take a while)
+```
+setup sbnd
+setup fife_utils
+ifdh_fetch  reco-62d37c8a-f09e-40e2-a002-9d9ff0247cbd.root
+```
