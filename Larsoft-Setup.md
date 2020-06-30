@@ -18,7 +18,8 @@ cd srcs
 mrb g --repo-type github sbndcode 
 ```
 Can choose to add other Larsoft repositories at this point too (e.g. larreco etc.)
-Should make sure to clone repositories as shown above and not in the "standard" way (i.e. git clone yada yada) otherwise CMake files become messy and it is a faff to try and fix (will need to run ```mrb uc```)
+
+If you choose to clone repositories in the "standard" way (i.e. git clone yada yada) instead of ```mrb g ``` as above, need to run ``` mrb uc``` to update the CMake files with the new repositories. This might be useful if using a forked repository instead of an official release.
  
 #### Build it
 ```
