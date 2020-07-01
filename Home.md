@@ -1,7 +1,9 @@
 Welcome to the larreco wiki!
 
-[[Larsoft Setup|Larsoft Setup]]
+[[Larsoft Setup.|Larsoft Setup]]
 
-[[How to generate events, access pre-made samples and view them|Generating and Viewing Events]]
+[[How to generate events, access pre-made samples and view them.|Generating and Viewing Events]]
 
-[[Calibrating the look up curves which map deposited charge to energy (redundant method) | Energy Calibration (old method)]]
+[[Calibrating the lookup curves which map deposited charge to energy (redundant method). | Energy Calibration (old method)]]
+
+[[Make Pandora use truth information when performing pattern recognition. Perhaps a fairer comparison when comparing reco vs truth.|Using Pandora in Cheating Mode]]
