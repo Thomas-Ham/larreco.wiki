@@ -25,7 +25,7 @@ If you choose to clone repositories in the "standard" way (i.e. git clone yada y
 ```
 cd $MRB_BUILDDIR
 mrbsetenv
-mrb install -j 4     # might be worth building on one of the buildgpvm's to speed this up
+mrb install -j 4     # might be worth building on one of the buildgpvm's to speed this up (-j 64)
 mrbslp
 ```
 
@@ -38,8 +38,18 @@ source localProducts_larsoft_v08_16_00_e17_prof/setup
 mrbslp
 mrbsetenv
 ```
- 
-## Wipe install and re-compile from scratch
+## Recompiling to apply changes
+If only existing files have been changed
+```
+cd $MRB_BUILDDIR
+make -j4               # Faster than doing mrb i 
+```
+If new files have been added need to do 
+```
+mrb i -j4              # Don't need to go to the build directory 
+```
+
+## Wipe install and recompile from scratch
 ```
 cd $MRB_BUILDDIR
 mrb z
