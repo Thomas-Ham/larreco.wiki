@@ -57,3 +57,15 @@ mrbsetenv
 mrb install -j 4
 ```
 
+## Using the Ninja build system (instead of make)
+Can choose to use Ninja instead of make which might be faster (or at least feel faster) 
+
+On a fresh install, first compile with
+```
+mrb i --generator ninja
+```
+
+and recompile with 
+```
+ninja    # uses max cores by default I believe 
+```
