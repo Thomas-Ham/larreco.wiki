@@ -67,5 +67,6 @@ mrb i --generator ninja
 
 and recompile with 
 ```
+cd $MRB_BUILDDIR
 ninja install   # uses max cores by default I believe 
 ```
